@@ -1,0 +1,9 @@
+[project]
+name = "framework-agents"
+version = "0.1.0"
+description = "ReAct agent on LangChain with tools served over MCP (SQL database, Wikipedia)"
+requires-python = ">=3.12"
+dependencies = [
+    "langchain[anthropic,mcp,openai]>=1.5.2",
+    "python-dotenv>=1.0.1",
+]
